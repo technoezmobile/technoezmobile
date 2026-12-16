@@ -91,8 +91,8 @@ My earlier experience also includes supplier support, customer service, website 
 ## 05 · Build log — GitHub activity
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/technoezmobile/technoezmobile/main/assets/contributions-motion-poster.png?v=49699737780">
-  <img src="https://raw.githubusercontent.com/technoezmobile/technoezmobile/main/assets/contributions-motion.gif?v=49699737780" width="100%" alt="Verified public contributions, active days and best public day, with a date-aligned contribution calendar. Private activity is excluded." />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/technoezmobile/technoezmobile/main/assets/contributions-motion-poster.png?v=49854813659">
+  <img src="https://raw.githubusercontent.com/technoezmobile/technoezmobile/main/assets/contributions-motion.gif?v=49854813659" width="100%" alt="Verified public contributions, active days and best public day, with a date-aligned contribution calendar. Private activity is excluded." />
 </picture>
 
 The contribution view uses public GitHub activity. Private contributions are not included.
